@@ -1,1 +1,2 @@
-index.class
+org/cat/shitpad/index.class
+org/cat/shitpad/TabBar.class
