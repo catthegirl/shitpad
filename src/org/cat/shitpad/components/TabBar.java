@@ -1,4 +1,4 @@
-package org.cat.shitpad;
+package org.cat.shitpad.components;
 
 import javax.swing.*;
 import java.awt.*;
