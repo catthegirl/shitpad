@@ -1,5 +1,8 @@
 package org.cat.shitpad;
 
+import org.cat.shitpad.components.*;
+import org.cat.shitpad.models.*;
+
 import javax.swing.*;
 import java.awt.*;
 
