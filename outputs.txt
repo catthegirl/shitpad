@@ -2,3 +2,5 @@ org/cat/shitpad/index.class
 
 org/cat/shitpad/components/TabBar.class
 org/cat/shitpad/components/TabBarLayout.class
+
+org/cat/shitpad/models/Tab.class

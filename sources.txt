@@ -2,3 +2,5 @@ org/cat/shitpad/index.java
 
 org/cat/shitpad/components/TabBar.java
 org/cat/shitpad/components/TabBarLayout.java
+
+org/cat/shitpad/models/Tab.java

@@ -8,6 +8,10 @@ public class Tab {
         filePath = path;
         label = path.substring(path.lastIndexOf('/'), path.length());
     }
+    public Tab(String path,String UserLabel){
+        filePath = path;
+        label = UserLabel;
+    }
     public String getFilePath() {
         return filePath;
     }
